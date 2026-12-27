@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy First Anniversary, Hiyu Baby</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#ffdde1,#ee9ca7 50%,#c79fef);background-size:200% 200%;animation:bgShift 14s ease-in-out infinite alternate;min-height:100vh;color:#4a2040;overflow-x:hidden}
+@keyframes bgShift{from{background-position:0% 0%}to{background-position:100% 100%}}
+#hearts,#sparkles{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.heart{position:absolute;bottom:-40px;animation:floatUp linear infinite;opacity:.7}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+.petal{position:absolute;top:-40px;animation:fall linear infinite;opacity:.8}
+@keyframes fall{0%{transform:translateY(0) translateX(0) rotate(0)}50%{transform:translateY(55vh) translateX(40px) rotate(180deg)}100%{transform:translateY(110vh) translateX(-30px) rotate(360deg);opacity:.2}}
+.star{position:absolute;color:#fff;animation:twinkle ease-in-out infinite;text-shadow:0 0 10px #fff,0 0 20px #ffb6d9}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.2)}}
+.page{display:none;position:relative;z-index:1;min-height:100vh;padding:40px 20px;max-width:800px;margin:auto;text-align:center;animation:fade .8s}
+.page.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+h1{font-family:'Dancing Script',cursive;font-size:3.2rem;margin:20px 0;color:#fff;text-shadow:0 3px 12px rgba(120,30,90,.4),0 0 25px rgba(255,182,217,.8);animation:glowTitle 3s ease-in-out infinite alternate}
+@keyframes glowTitle{from{text-shadow:0 3px 12px rgba(120,30,90,.4),0 0 15px rgba(255,182,217,.5)}to{text-shadow:0 3px 12px rgba(120,30,90,.4),0 0 35px rgba(255,255,255,.95)}}
+h2{font-family:'Dancing Script',cursive;font-size:2.4rem;margin-bottom:20px;color:#fff;text-shadow:0 2px 8px rgba(120,30,90,.4),0 0 18px rgba(255,182,217,.7)}
+p{line-height:1.8;font-size:1.05rem;margin:12px 0}
+.card{background:rgba(255,255,255,.65);backdrop-filter:blur(10px);border-radius:24px;padding:28px;margin:20px 0;box-shadow:0 10px 30px rgba(120,30,90,.2),0 0 25px rgba(255,182,217,.35)}
+.btn{background:linear-gradient(135deg,#ff6b9d,#c44dff);color:#fff;border:none;padding:14px 30px;border-radius:50px;font-size:1rem;font-family:inherit;cursor:pointer;margin:8px;box-shadow:0 6px 18px rgba(196,77,255,.4);transition:.3s}
+.btn:hover{transform:translateY(-3px) scale(1.05);box-shadow:0 8px 26px rgba(255,107,157,.7)}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:20px}
+.menu .btn{margin:0;padding:22px}
+.big-heart{font-size:5rem;animation:beat 1.2s infinite;filter:drop-shadow(0 0 18px #ff6b9d)}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+.timer{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:20px 0}
+.timer div{background:rgba(255,255,255,.75);border-radius:18px;padding:16px 14px;min-width:78px;box-shadow:0 6px 16px rgba(120,30,90,.2)}
+.timer span{display:block;font-size:2rem;font-weight:600;color:#c2185b}
+.timer small{font-size:.75rem;letter-spacing:1px;text-transform:uppercase}
+/* ===== OUR JOURNEY: CONTINUOUS HEART TIMELINE ===== */
+#memories.page{
+  width:min(100%, 1240px);
+  max-width:1240px;
+  padding:38px 22px 60px;
+}
+#memories > p{
+  max-width:950px;
+  margin:10px auto 28px;
+  color:#512b45;
+}
+#memories .card{
+  width:100%;
+  margin:24px auto;
+  padding:42px 48px;
+  border-radius:30px;
+  background:rgba(255,248,250,.82);
+  box-shadow:0 12px 34px rgba(153,65,112,.16);
+}
+#memories .timeline{
+  position:relative;
+  margin:8px 0;
+  padding:8px 0 8px 54px;
+  border:0;
+  text-align:center;
+}
+#memories .timeline:before{
+  content:"";
+  position:absolute;
+  left:14px;
+  top:18px;
+  bottom:18px;
+  width:3px;
+  border-radius:5px;
+  background:rgba(255,255,255,.98);
+  box-shadow:0 0 8px rgba(255,255,255,.75);
+}
+#memories .tl{
+  position:relative;
+  margin:0;
+  padding:24px 12px 30px;
+  text-align:center;
+  border-bottom:1px solid rgba(194,24,91,.09);
+}
+#memories .tl:last-child{border-bottom:0}
+#memories .tl:before{
+  content:"💗";
+  position:absolute;
+  left:-54px;
+  top:27px;
+  width:30px;
+  text-align:center;
+  font-size:1.35rem;
+  line-height:1;
+  filter:drop-shadow(0 2px 5px rgba(194,24,91,.18));
+}
+#memories .tl .date{
+  display:block;
+  margin:0 0 5px;
+  color:#9b4d8a;
+  font-size:.82rem;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+#memories .tl b{
+  display:block;
+  margin:0 0 10px;
+  color:#c2185b;
+  font-size:1.12rem;
+}
+#memories .tl p{
+  max-width:940px;
+  margin:0 auto;
+  color:#4a2040;
+  line-height:1.85;
+  font-size:1.04rem;
+}
+@media(max-width:650px){
+  #memories.page{padding:32px 12px 44px}
+  #memories .card{padding:22px 12px;border-radius:22px}
+  #memories .timeline{padding-left:34px}
+  #memories .timeline:before{left:7px}
+  #memories .tl{padding:20px 5px 24px}
+  #memories .tl:before{left:-41px;font-size:1.15rem}
+  #memories .tl p{font-size:.96rem}
+}
+audio{width:100%;margin:10px 0}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:5}
+.back{position:fixed;top:14px;left:14px;z-index:10;display:none}
+
+/* ===== HOW WE MET: ANIMATED STAGE ===== */
+.hm-wrap{position:relative;width:100%;max-width:460px;margin:0 auto;border-radius:20px;overflow:hidden;box-shadow:0 0 0 4px #fff,0 8px 24px rgba(120,30,90,.25);height:340px}
+.hm-stage{position:absolute;left:0;top:0;width:460px;height:340px;transform-origin:top left;background:linear-gradient(#ffd9e8 0%,#fff0d6 70%)}
+.hm-deco{position:absolute;top:8px;left:0;right:0;text-align:center;font-size:22px;letter-spacing:10px;white-space:nowrap;overflow:hidden}
+.hm-lights{position:absolute;top:44px;left:0;right:0;text-align:center;font-size:14px;letter-spacing:12px;white-space:nowrap;overflow:hidden;opacity:.85}
+.hm-floor{position:absolute;bottom:0;left:0;right:0;height:62px;background:linear-gradient(#e8a0b8,#d98aa6);border-top:4px solid #fff}
+.hm-chars{position:absolute;inset:0}
+.hm-char{position:absolute;bottom:46px;width:70px;height:130px;left:520px}
+.hm-char:after{content:'';position:absolute;left:8px;right:8px;bottom:-5px;height:10px;border-radius:50%;background:rgba(90,20,60,.22);z-index:0}
+.hm-fig{position:absolute;left:0;bottom:0;width:70px;height:130px;transform-origin:bottom center;z-index:1}
+.hm-small .hm-fig{transform:scale(.72)}
+.hm-mid .hm-fig{transform:scale(.86)}
+.hm-mid .hm-bubble{margin-bottom:-12px}
+.hm-in{position:absolute;inset:0;animation:hmBob 1s ease-in-out infinite alternate}
+@keyframes hmBob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+.hm-shake{animation:hmShake .18s infinite}
+@keyframes hmShake{0%,100%{transform:translateX(0)}50%{transform:translateX(-5px)}}
+.hm-in>*{position:absolute}
+.hm-hairb{left:8px;top:3px;width:54px;height:78px;border-radius:27px 27px 12px 12px;background:var(--hair);z-index:1}
+.hm-hairb.wide{left:4px;width:62px;border-radius:31px 31px 16px 16px}
+.hm-leg{top:96px;width:13px;height:32px;border-radius:0 0 6px 6px;background:var(--bottom);z-index:1;border-bottom:5px solid #4a2040}
+.hm-leg.l{left:20px}.hm-leg.r{left:37px}
+.hm-char.dress .hm-leg{background:var(--skin)}
+.hm-arm{top:58px;width:11px;height:34px;border-radius:8px;background:var(--top);z-index:2;border-bottom:7px solid var(--skin)}
+.hm-arm.l{left:5px}.hm-arm.r{left:54px}
+.hm-torso{left:14px;top:54px;width:42px;height:46px;border-radius:14px 14px 6px 6px;background:var(--top);z-index:3}
+.hm-torso.dress{left:10px;width:50px;height:70px;border-radius:14px 14px 18px 18px}
+.hm-head{left:12px;top:6px;width:46px;height:46px;border-radius:50%;background:var(--skin);z-index:4}
+.hm-hair{left:10px;top:2px;width:50px;height:21px;border-radius:25px 25px 8px 8px;background:var(--hair);z-index:5}
+.hm-scarf{left:9px;top:54px;width:52px;height:11px;border-radius:8px;background:var(--scarf,transparent);z-index:5}
+.hm-face{left:12px;top:6px;width:46px;height:46px;z-index:6}
+.hm-face i{position:absolute;display:block}
+.hm-eye{top:22px;width:6px;height:7px;border-radius:50%;background:#2b1530;transition:all .2s}
+.hm-eye.l{left:11px}.hm-eye.r{left:29px}
+.hm-brow{top:15px;width:10px;height:2.5px;border-radius:2px;background:#2b1530;transition:all .2s}
+.hm-brow.l{left:9px}.hm-brow.r{left:27px}
+.hm-mouth{left:16px;top:32px;width:14px;height:7px;border-bottom:2.5px solid #8a2a45;border-radius:0 0 14px 14px;transition:all .2s}
+.hm-cheek{top:29px;width:9px;height:5px;border-radius:50%;background:#ff7aa0;opacity:.45;transition:all .2s}
+.hm-cheek.l{left:2px}.hm-cheek.r{left:35px}
+
+/* moods */
+.hm-char[data-mood=angry] .hm-brow.l{transform:rotate(22deg);top:16px}
+.hm-char[data-mood=angry] .hm-brow.r{transform:rotate(-22deg);top:16px}
+.hm-char[data-mood=angry] .hm-mouth{border-bottom:none;border-top:2.5px solid #8a2a45;border-radius:14px 14px 0 0;top:35px;height:5px}
+.hm-char[data-mood=angry] .hm-cheek{background:#ff3b3b;opacity:.65}
+.hm-char[data-mood=love] .hm-eye{background:transparent}
+.hm-char[data-mood=love] .hm-eye:after{content:'♥';position:absolute;left:-4px;top:-5px;font-size:15px;line-height:1;color:#ff2d6f}
+.hm-char[data-mood=love] .hm-mouth{border:none;background:#c2185b;height:8px;width:14px;border-radius:0 0 14px 14px}
+.hm-char[data-mood=love] .hm-cheek{opacity:.8}
+.hm-char[data-mood=shy] .hm-eye{height:3px;top:25px}
+.hm-char[data-mood=shy] .hm-mouth{width:8px;left:19px;height:4px}
+.hm-char[data-mood=shy] .hm-cheek{background:#ff3d78;opacity:.85;width:11px}
+.hm-char[data-mood=confused] .hm-brow.l{transform:translateY(-3px) rotate(-12deg)}
+.hm-char[data-mood=confused] .hm-brow.r{transform:rotate(8deg)}
+.hm-char[data-mood=confused] .hm-mouth{border-bottom:none;height:2.5px;width:10px;left:18px;top:36px;background:#8a2a45;transform:rotate(-10deg)}
+.hm-char[data-mood=shock] .hm-eye{height:9px;width:8px;top:21px}
+.hm-char[data-mood=shock] .hm-brow{top:11px}
+.hm-char[data-mood=shock] .hm-mouth{width:8px;height:8px;left:19px;top:33px;border:2.5px solid #8a2a45;border-radius:50%}
+.hm-char[data-mood=shock] .hm-cheek{background:#ff3d78;opacity:.7}
+
+.hm-bubble{position:absolute;bottom:100%;margin-bottom:6px;left:0;background:#fff;border-radius:12px;padding:6px 10px;font-size:14px;line-height:1.25;font-weight:600;width:max-content;max-width:132px;text-align:center;opacity:0;pointer-events:none;transition:opacity .35s;color:#4a2040;box-shadow:0 4px 10px rgba(0,0,0,.18);z-index:20}
+.hm-small .hm-bubble{margin-bottom:-30px}
+.hm-bubble.on{opacity:1}
+.hm-bubble:after{content:'';position:absolute;top:100%;left:var(--tx,50%);margin-left:-7px;border:7px solid transparent;border-top-color:#fff}
+.hm-float{position:absolute;font-size:26px;z-index:15;pointer-events:none;animation:hmRise 2s ease-out forwards}
+@keyframes hmRise{0%{opacity:0;transform:translateY(0) scale(.6)}20%{opacity:1}100%{opacity:0;transform:translateY(-80px) scale(1.3)}}
+.hm-cap{min-height:56px;font-weight:600;font-size:1.15rem;color:#7a2a5a;margin-top:14px}
+.hm-end{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(255,230,240,.93);font-family:'Dancing Script',cursive;font-size:34px;color:#c2185b;opacity:0;pointer-events:none;transition:opacity 1s;z-index:30}
+.hm-end.on{opacity:1}
+
+/* ===== COMIC SLIDESHOW ===== */
+.comic{position:relative;width:100%;max-width:520px;margin:0 auto;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(120,30,90,.3),0 0 30px rgba(255,182,217,.6);border:6px solid #fff}
+.comic-track{display:flex;transition:transform .6s ease}
+.comic-slide{flex:0 0 100%;width:100%;min-width:0;padding:0;box-sizing:border-box}
+.comic-slide img{width:100%;height:auto;min-height:0;max-height:none;display:block;object-fit:contain;background:transparent}
+.comic-cap{padding:12px;font-family:'Dancing Script',cursive;font-size:1.5rem;color:#c2185b;background:#fff}
+.comic-nav{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:14px}
+.comic-dots{display:flex;gap:8px}
+.comic-dots span{width:10px;height:10px;border-radius:50%;background:#fff;opacity:.6;transition:.3s}
+.comic-dots span.on{background:#c2185b;opacity:1;transform:scale(1.4)}
+
+/* ===== REASONS (FLIP CARDS) ===== */
+.reasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-top:20px}
+.flip{perspective:800px;height:150px;cursor:pointer}
+.flip-in{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.flip.open .flip-in{transform:rotateY(180deg)}
+.flip-f,.flip-b{position:absolute;inset:0;backface-visibility:hidden;border-radius:20px;display:flex;align-items:center;justify-content:center;padding:14px;box-shadow:0 8px 22px rgba(120,30,90,.25)}
+.flip-f{background:linear-gradient(135deg,#ff6b9d,#c44dff);color:#fff;font-size:2.4rem;flex-direction:column}
+.flip-f small{font-size:.8rem;margin-top:4px;font-family:'Poppins',sans-serif}
+.flip-b{background:#fff;transform:rotateY(180deg);font-size:.95rem;line-height:1.5;color:#7a2a5a;font-weight:600}
+</style>
+</head>
+<body>
+<div id="hearts"></div>
+<div id="sparkles"></div>
+<canvas id="confetti"></canvas>
+<button class="btn back" id="backBtn" onclick="go('menu')">← Menu</button>
+
+<!-- PAGE 1: WELCOME -->
+<section class="page active" id="welcome">
+  <div class="big-heart">💖</div>
+  <h1>Happy 1st Anniversary, My Hayu Baby!</h1>
+  <div class="card">
+    <p>One year ago, our story officially began.</p>
+    <p>This little website is my gift to you, with all my love.</p>
+  </div>
+  <button class="btn" onclick="go('menu');boom()">Open Your Gift 🎁</button>
+</section>
+
+<!-- PAGE 2: MENU -->
+<section class="page" id="menu">
+  <h2>Our Little World</h2>
+  <p>Choose where you want to go, my love.</p>
+  <div class="menu">
+    <button class="btn" onclick="go('timerPage')">⏳ Our Time Together</button>
+    <button class="btn" onclick="go('loveTimerPage')">💘 Since I Loved You</button>
+    <button class="btn" onclick="go('storyPage')">🎬 How We Met</button>
+    <button class="btn" onclick="go('comicPage');showComic(0)">🎨 Our Comic</button>
+    <button class="btn" onclick="go('memories')">📸 Our Journey</button>
+    <button class="btn" onclick="go('reasonsPage')">💎 365 Reasons I Love You</button>
+    <button class="btn" onclick="go('songs')">🎵 Our Songs</button>
+    <button class="btn" onclick="go('letter')">💌 A Letter For You</button>
+  </div>
+</section>
+
+<!-- PAGE 3: TIMER -->
+<section class="page" id="timerPage">
+  <h2>Time We Have Spent Together</h2>
+  <p>Since 27 December 2025, 2:11 AM, the best moment of my life.</p>
+  <div class="timer">
+    <div><span id="tY">0</span><small>Years</small></div>
+    <div><span id="tM">0</span><small>Months</small></div>
+    <div><span id="tD">0</span><small>Days</small></div>
+    <div><span id="tH">0</span><small>Hours</small></div>
+    <div><span id="tMin">0</span><small>Minutes</small></div>
+    <div><span id="tS">0</span><small>Seconds</small></div>
+  </div>
+  <div class="card">
+    <p>And every single second of it has been worth it. 💕</p>
+  </div>
+</section>
+
+<!-- PAGE: SINCE I LOVED YOU -->
+<section class="page" id="loveTimerPage">
+  <h2>Since I Loved You 💘</h2>
+  <p>I do not know the exact day, so here are both.</p>
+  <h2 style="font-size:1.8rem;margin-top:30px">Since 14 September 2019</h2>
+  <div class="timer">
+    <div><span id="aY">0</span><small>Years</small></div>
+    <div><span id="aM">0</span><small>Months</small></div>
+    <div><span id="aD">0</span><small>Days</small></div>
+    <div><span id="aH">0</span><small>Hours</small></div>
+    <div><span id="aMin">0</span><small>Minutes</small></div>
+    <div><span id="aS">0</span><small>Seconds</small></div>
+  </div>
+  <h2 style="font-size:1.8rem;margin-top:30px">Since 15 September 2019</h2>
+  <div class="timer">
+    <div><span id="bY">0</span><small>Years</small></div>
+    <div><span id="bM">0</span><small>Months</small></div>
+    <div><span id="bD">0</span><small>Days</small></div>
+    <div><span id="bH">0</span><small>Hours</small></div>
+    <div><span id="bMin">0</span><small>Minutes</small></div>
+    <div><span id="bS">0</span><small>Seconds</small></div>
+  </div>
+  <div class="card">
+    <p>I have loved you since we were kids, and I will love you for the rest of my life. 💖</p>
+  </div>
+</section>
+
+<!-- PAGE 4: HOW WE MET -->
+<section class="page" id="storyPage">
+  <h2>How We Met 💕</h2>
+  <div class="card">
+    <div class="hm-wrap" id="hmWrap">
+      <div class="hm-stage" id="hmStage">
+        <div class="hm-deco">🎀 🎈 🎀 🎈 🎀 🎈 🎀 🎈</div>
+        <div class="hm-lights">✨ 💡 ✨ 💡 ✨ 💡 ✨ 💡 ✨</div>
+        <div class="hm-floor"></div>
+        <div class="hm-chars" id="hmChars"></div>
+        <div class="hm-end" id="hmEnd">The beginning of us 💖</div>
+      </div>
+    </div>
+    <p class="hm-cap" id="hmCaption"></p>
+    <button class="btn" onclick="playStory()">▶ Play the Story</button>
+  </div>
+  <div class="card">
+    <p>After that, we found each other again on 22 December 2025, and on 27 December 2025 at 2:11 AM, our real story began. 💖</p>
+  </div>
+</section>
+
+
+<!-- PAGE: OUR COMIC -->
+<section class="page" id="comicPage">
+  <h2>How It All Started 🎨</h2>
+  <p>Our story, drawn just for us.</p>
+
+  <div class="card">
+    <div class="comic">
+      <div class="comic-track" id="comicTrack">
+
+        <div class="comic-slide">
+          <img src="images/comic1.jpg" alt="Comic 1"
+               onerror="this.alt='Image 1 not found'; this.style.display='none'; this.nextElementSibling.textContent='Missing: images/comic1.jpg';">
+          <div class="comic-cap">Neema's Wedding</div>
+        </div>
+
+        <div class="comic-slide">
+          <img src="images/comic2.jpg" alt="Comic 2"
+               onerror="this.alt='Image 2 not found'; this.style.display='none'; this.nextElementSibling.textContent='Missing: images/comic2.jpg';">
+          <div class="comic-cap">The Winger Route</div>
+        </div>
+
+        <div class="comic-slide">
+          <img src="images/comic3.jpg" alt="Comic 3"
+               onerror="this.style.display='none'; this.nextElementSibling.textContent='Missing: images/comic3.jpg';">
+          <div class="comic-cap">The 2024 Group Chat</div>
+        </div>
+
+        <div class="comic-slide">
+          <img src="images/comic4.jpg" alt="Comic 4"
+               onerror="this.style.display='none'; this.nextElementSibling.textContent='Missing: images/comic4.jpg';">
+          <div class="comic-cap">Found your Instagram</div>
+        </div>
+
+        <div class="comic-slide">
+          <img src="images/comic5.jpg" alt="Comic 5"
+               onerror="this.style.display='none'; this.nextElementSibling.textContent='Missing: images/comic5.jpg';">
+          <div class="comic-cap">Admiring and Stalking You</div>
+        </div>
+
+        <div class="comic-slide">
+          <img src="images/comic6.jpg" alt="Comic 6"
+               onerror="this.style.display='none'; this.nextElementSibling.textContent='Missing: images/comic6.jpg';">
+          <div class="comic-cap">The December Group Chat and The Silent Call</div>
+        </div>
+
+        <div class="comic-slide">
+          <img src="images/comic7.jpg" alt="Comic 7"
+               onerror="this.style.display='none'; this.nextElementSibling.textContent='Missing: images/comic7.jpg';">
+          <div class="comic-cap">The Confession</div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="comic-nav">
+      <button class="btn" onclick="showComic(comicIdx-1)">←</button>
+      <div class="comic-dots" id="comicDots"></div>
+      <button class="btn" onclick="showComic(comicIdx+1)">→</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- PAGE 5: OUR JOURNEY -->
+<section class="page" id="memories">
+  <h2>Our Journey</h2>
+  <p>Every little step that brought us here, Haya. And every single time we met, you took my breath away in a new way. 💗</p>
+
+  <div class="card">
+    <div class="timeline">
+
+      <div class="tl">
+        <span class="date">14 or 15 September 2019</span>
+        <b>The First Glance</b>
+        <p>At a wedding, I was playing with your little brother when you came over, angry at the two of us. I do not even remember what you said. I only remember your eyes. I told you how beautiful your eyes and eyebrows were. You did not understand what I said, and you do not even remember it, but I was blushing the whole time. Then the elder didis sent us running away because they thought we were flirting. We were just kids, but that little moment stayed with me.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">2024</span>
+        <b>So Close, Yet So Shy</b>
+        <p>We were in the same group chat, but I had such a huge crush on you that I was too shy to say a single word to you. I talked to everyone else, and secretly it was only you I wanted to talk to.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">26 October 2025</span>
+        <b>Your Instagram</b>
+        <p>I found your Instagram and sent you a follow request. I liked your posts and admired your beauty in every picture. You are the only person whose photos I have ever liked.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">22 December 2025</span>
+        <b>The Group Chat</b>
+        <p>I was added to a group chat, and the moment I knew you were in it, I jumped in. We were both shy at first. Then everyone started shipping us, and we pretended to be annoyed, but deep down we loved it. We ended up on a call with another cousin, and neither of us said a word. But you stayed, and I stayed. We were silent, but we were together, and that moment felt so special. Then Areesha told me that you liked me, and I knew I liked you too.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">27 December 2025, 2:11 AM</span>
+        <b>You Became Mine</b>
+        <p>I told you, "Miss Haya Jaan, I too love you, and I am ready to be your partner forever." That was the moment our story officially began.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">12 April 2026</span>
+        <b>Pick and Choose, Our First Hug</b>
+        <p>You were coming there with your family and asked me to meet you. I was shy and said no, so you made me a deal: your hair tie if I came. I wanted to see you anyway, so I came. We hugged for the first time. Then your mom spotted us, and we panicked and ran up and down the lift between floors like it was a funny little adventure. Your smile that day made me forget every bit of my shyness.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">29 April 2026</span>
+        <b>The Function at My Home</b>
+        <p>There was a function at my home. You came late at night, and every cousin was there, since everyone knew we were dating. We spent time together, and I fed you with my own hands. Having you under my roof felt like a dream.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">30 April 2026</span>
+        <b>The Next Morning</b>
+        <p>I got you ice cream before you went home. I was sad after you left, because we had not talked much, and my mood was completely off.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">1 May 2026</span>
+        <b>Our First Date, Delhi Heights</b>
+        <p>You planned this date to cheer me up. It was you, me, and your brother. I brought you a bouquet of 100 roses, chocolates, and a small stuffed toy keychain. You gave me a luxury perfume, which I still have and love. I put a promise ring on your finger with my own hands, kissed your hand, and promised that I would marry you. We fed each other with our own hands, and we took so many photos. You glowed brighter than all those roses.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">12 June 2026</span>
+        <b>A Sudden Date at Delhi Heights</b>
+        <p>It was me, you, and your brother again, and we spent so much time together. I gave you a hair bow and a gajra for your hands. I picked you up in my arms, and holding you felt like holding the whole world.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">2 July 2026</span>
+        <b>The Nail Shop</b>
+        <p>You were getting your nails done in the same building, so I came to meet you. We had one or two hours at Delhi Heights, and I went with you to get your hair done. A short date, but it counts. Even in a busy little shop, you were the only one I could see.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">13 July 2026</span>
+        <b>The Terrace Restaurant</b>
+        <p>We went on a short car ride and ate at Terrace. A waiter ran to us and told us this was not the place for kissing, and we laughed so hard. Then your mom called, so I dropped you home in a hurry. Your laugh that day is still my favourite sound.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">12 August 2026</span>
+        <b>Clingy and Happy</b>
+        <p>At Delhi Heights, we spent the day close together. You put lip gloss on my lips, I tied your laces while you sat on my lap, and I carried you on my back down the stairs. We took the cutest photos, and our lift moment was a very special part of that day. You were pure sweetness from morning to evening.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">15 August 2026</span>
+        <b>A Day at Your Home</b>
+        <p>A sweet day at your home, just the two of us, with lots of cute moments and happy memories. I really love that day the most.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">1 September 2026</span>
+        <b>My Birthday, Late and Perfect</b>
+        <p>My birthday was on 26 August, but we could not meet, so we celebrated on 1 September. You gave me a beautiful handwritten letter and a PS5 with an extra controller. We cut a cake with your little brother and sister. We took so many photos, and my favourite is the one with the rainbow behind us. Thank you for the PS5 and the letter. You made me feel so special. Standing next to you under that rainbow, I knew you were my real treasure.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">6 September 2026</span>
+        <b>The Wedding</b>
+        <p>We could not meet properly because there were so many people, but we were together the whole time. We took some pictures. Even in a crowded wedding, my eyes kept finding you.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">7 September 2026</span>
+        <b>Your Mom's Hug</b>
+        <p>We spent a lot of time together, all the cousins together, and your mom came to me and said, "Promise me you will never leave my daughter. I trust you and I love you." Then she hugged me. We took two cute pictures together. I promise, Haya, with all my heart.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">25 September 2026</span>
+        <b>Your Birthday Celebration</b>
+        <p>Your birthday is on 12 October, but we could not meet then, so we celebrated at Delhi Heights. I was sick, but you still took such good care of me. I got you a Dyson hair dryer and we cut a cake. I am sorry I could not write you a letter that day. I was too sick, so it stayed unfinished. Your care made me feel better than any medicine could.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">5 November 2026</span>
+        <b>Pick and Choose, Again</b>
+        <p>We ate so much. I fed you, you fed me, and we shared one plate. You gave me another cute letter. Molly's Cafe was packed, so we went to 14th Avenue nearby, had a slice of cake, and made two reels. Every little thing felt like a movie with you in it.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">15 December 2026</span>
+        <b>Our Victory</b>
+        <p>Your class 10th result came out, and you scored 492 out of 500. Your victory was my victory, so it was our victory. I am so proud of you, and I know you will do even better in life.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">16 December 2026</span>
+        <b>First Snowfall</b>
+        <p>It was the first snowfall of the year in Srinagar. We met at Delhi Heights with Areesha, Sayf, Musaad, your little brother Shayaan, and me. We played in the snow and took the most beautiful pictures. Areesha clicked our photos. Then I dropped you home, and your mom hugged me, blessed me, and gave me chocolates and money. With snow in your hair and joy on your face, you looked like a winter fairy tale.</p>
+      </div>
+
+      <div class="tl">
+        <span class="date">17 December 2026</span>
+        <b>City Walk Mall</b>
+        <p>I picked you up in the car with Shayaan and your cousin Di, and we went to City Walk Mall so you could get a phone. Sadly your father did not allow it, but we ate and had a lovely time. I gave you a bouquet, held your hand while I drove, and dropped you home. Holding your hand on that drive was my favourite part of the whole year.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PAGE: REASONS -->
+<section class="page" id="reasonsPage">
+  <h2>365 Reasons I Love You 💎</h2>
+  <p>One for every day of the year. Tap any card to open it.</p>
+  <button class="btn" onclick="shuffleReasons()">🔀 Shuffle All Reasons</button>
+  <div class="reasons" id="reasonsGrid"></div>
+</section>
+
+<!-- PAGE 6: SONGS -->
+<section class="page" id="songs">
+  <h2>Our Songs ❤️</h2>
+  <div class="card">
+    <img src="./images/reflection.jpg" alt="Reflection song poster" style="width:100%; max-width:300px; height:300px; object-fit:cover; border-radius:15px; display:block; margin:15px auto;">
+    <h3>🎵 Reflection – The Neighbourhood</h3>
+    <p>The song that reminds us of how it all began.</p>
+    <audio controls preload="metadata" style="width:100%;">
+      <source src="./music/reflection.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+  <div class="card">
+    <img src="./images/attention.jpg" alt="Attention song poster" style="width:100%; max-width:300px; height:300px; object-fit:cover; border-radius:15px; display:block; margin:15px auto;">
+    <h3>🎵 Attention – Charlie Puth</h3>
+    <p>The song that is us. ❤️</p>
+    <audio controls preload="metadata" style="width:100%;">
+      <source src="./music/attention.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+</section>
+
+<!-- PAGE 7: LETTER -->
+<section class="page" id="letter">
+  <h2>For My Haya</h2>
+  <div class="card">
+    <p>Hiyu Baby, you have been my first crush, my first love, and I truly believe my last 😭❤️.</p>
+    <p>From a tiny glance in 2019 to this very day, you have been the sweetest part of my life.</p>
+    <p>Thank you for every hug, every date, every laugh, and for choosing me.</p>
+    <p>Here is to our first year, and to all the years still waiting for us.</p>
+    <p><b>I love you, forever and for eternity 💖.</b></p>
+    <p>Yours, Siyu</p>
+  </div>
+  <button class="btn" onclick="boom()">Celebrate 🎉</button>
+</section>
+<script>
+// ===== CONFETTI =====
+const cv=document.getElementById('confetti'),cx=cv.getContext('2d');
+function size(){cv.width=innerWidth;cv.height=innerHeight}
+size();addEventListener('resize',size);
+let bits=[];
+function boom(){
+  for(let i=0;i<150;i++)bits.push({x:innerWidth/2,y:innerHeight/2,vx:(Math.random()-.5)*16,vy:(Math.random()-.9)*16,c:`hsl(${Math.random()*360},90%,65%)`,s:5+Math.random()*7,l:120});
+}
+function loop(){
+  cx.clearRect(0,0,cv.width,cv.height);
+  bits=bits.filter(b=>b.l>0);
+  bits.forEach(b=>{b.x+=b.vx;b.y+=b.vy;b.vy+=.3;b.l--;cx.fillStyle=b.c;cx.fillRect(b.x,b.y,b.s,b.s)});
+  requestAnimationFrame(loop);
+}
+loop();
+setTimeout(boom,600);
+
+// ===== PAGE NAVIGATION =====
+function go(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.getElementById('backBtn').style.display = (id==='welcome'||id==='menu') ? 'none' : 'block';
+  if(id==='storyPage'){
+    // wait one frame so the page is visible and has a real width
+    requestAnimationFrame(()=>{fitStage();playStory()});
+  } else {stopStory()}
+  window.scrollTo(0,0);
+}
+
+// ===== FLOATING HEARTS =====
+const hc=document.getElementById('hearts');
+for(let i=0;i<25;i++){
+  const h=document.createElement('div');
+  h.className='heart';
+  h.textContent=['💖','💕','💗','🌸'][i%4];
+  h.style.left=Math.random()*100+'vw';
+  h.style.fontSize=(14+Math.random()*24)+'px';
+  h.style.animationDuration=(8+Math.random()*10)+'s';
+  h.style.animationDelay=(Math.random()*10)+'s';
+  hc.appendChild(h);
+}
+
+// ===== FALLING PETALS =====
+for(let i=0;i<18;i++){
+  const p=document.createElement('div');
+  p.className='petal';
+  p.textContent=['🌹','🌸','🤍'][i%3];
+  p.style.left=Math.random()*100+'vw';
+  p.style.fontSize=(14+Math.random()*14)+'px';
+  p.style.animationDuration=(10+Math.random()*10)+'s';
+  p.style.animationDelay=(Math.random()*12)+'s';
+  hc.appendChild(p);
+}
+
+// ===== TWINKLING STARS =====
+const sc=document.getElementById('sparkles');
+for(let i=0;i<30;i++){
+  const s=document.createElement('div');
+  s.className='star';
+  s.textContent='✦';
+  s.style.left=Math.random()*100+'vw';
+  s.style.top=Math.random()*100+'vh';
+  s.style.fontSize=(8+Math.random()*14)+'px';
+  s.style.animationDuration=(2+Math.random()*3)+'s';
+  s.style.animationDelay=(Math.random()*4)+'s';
+  sc.appendChild(s);
+}
+
+// ===== HOW WE MET: ANIMATED STAGE =====
+const HM_W=460,HM_H=340,HM_OFF=520;
+const hmStage=document.getElementById('hmStage');
+const hmWrap=document.getElementById('hmWrap');
+const hmPos={};
+const hmTimers=[];
+
+function fitStage(){
+  const w=hmWrap.clientWidth||HM_W;
+  const s=Math.min(1,w/HM_W);
+  hmStage.style.transform='scale('+s+')';
+  hmWrap.style.height=(HM_H*s)+'px';
+}
+addEventListener('resize',fitStage);
+if(window.ResizeObserver)new ResizeObserver(fitStage).observe(hmWrap);
+
+const hmCast=[
+  {id:'hmS', skin:'#f1c9a5',hair:'#2b1a14',top:'#4a90d9',bottom:'#34495e',mid:1},
+  {id:'hmB', skin:'#f1c9a5',hair:'#3a2418',top:'#f2b632',bottom:'#3d6b9c',small:1},
+  {id:'hmH', skin:'#f6d3b5',hair:'#1d1218',top:'#ff6b9d',dress:1,long:1,mid:1},
+  {id:'hmD1',skin:'#efc7a2',hair:'#4b2a1c',top:'#16a085',dress:1,long:1,scarf:'#f7c6d9'},
+  {id:'hmD2',skin:'#e8bb94',hair:'#2a1a22',top:'#8e44ad',dress:1,long:1,wide:1,scarf:'#ffd166'}
+];
+document.getElementById('hmChars').innerHTML=hmCast.map(c=>`
+<div class="hm-char${c.small?' hm-small':''}${c.mid?' hm-mid':''}${c.dress?' dress':''}" id="${c.id}" data-mood="happy" style="--skin:${c.skin};--hair:${c.hair};--top:${c.top};--bottom:${c.bottom||c.top};${c.scarf?'--scarf:'+c.scarf+';':''}">
+  <div class="hm-bubble"></div>
+  <div class="hm-fig"><div class="hm-in">
+    ${c.long?`<div class="hm-hairb${c.wide?' wide':''}"></div>`:''}
+    <div class="hm-leg l"></div><div class="hm-leg r"></div>
+    <div class="hm-arm l"></div><div class="hm-arm r"></div>
+    <div class="hm-torso${c.dress?' dress':''}"></div>
+    <div class="hm-head"></div><div class="hm-hair"></div>
+    ${c.scarf?'<div class="hm-scarf"></div>':''}
+    <div class="hm-face"><i class="hm-brow l"></i><i class="hm-brow r"></i><i class="hm-eye l"></i><i class="hm-eye r"></i><i class="hm-cheek l"></i><i class="hm-cheek r"></i><i class="hm-mouth"></i></div>
+  </div></div>
+</div>`).join('');
+
+function hmEl(id){return document.getElementById(id)}
+function hmAt(ms,fn){hmTimers.push(setTimeout(fn,ms))}
+function setCaption(t){hmEl('hmCaption').textContent=t}
+
+const hmCur={},hmTween={};
+function hmMove(id,x,dur){
+  if(dur===undefined)dur=2200;
+  hmPos[id]=x;
+  const from=(hmCur[id]===undefined)?x:hmCur[id];
+  if(!dur){hmCur[id]=x;delete hmTween[id];hmEl(id).style.left=x+'px';return}
+  hmTween[id]={from:from,to:x,t0:performance.now(),dur:dur};
+}
+function hmTick(now){
+  for(const id in hmTween){
+    const a=hmTween[id];
+    let p=Math.min(1,(now-a.t0)/a.dur);
+    const e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;
+    const x=a.from+(a.to-a.from)*e;
+    hmCur[id]=x;hmEl(id).style.left=x+'px';
+    if(p>=1)delete hmTween[id];
+  }
+  requestAnimationFrame(hmTick);
+}
+requestAnimationFrame(hmTick);
+function hmMood(id,m){hmEl(id).setAttribute('data-mood',m)}
+function hmShake(id,on){hmEl(id).classList.toggle('hm-shake',on)}
+function hmSay(id,text,ms){
+  const c=hmEl(id),b=c.querySelector('.hm-bubble');
+  b.textContent=text;
+  b.style.left='0px';b.style.removeProperty('--tx');
+  const w=b.offsetWidth;
+  const cx0=hmPos[id]+35;
+  let left=cx0-w/2;
+  left=Math.max(4,Math.min(HM_W-w-4,left));
+  b.style.left=(left-hmPos[id])+'px';
+  b.style.setProperty('--tx',(cx0-left)+'px');
+  b.classList.add('on');
+  hmAt(ms,()=>b.classList.remove('on'));
+}
+function hmFloat(id,emoji){
+  const f=document.createElement('div');
+  f.className='hm-float';f.textContent=emoji;
+  f.style.left=(hmPos[id]+22)+'px';f.style.bottom='185px';
+  hmStage.appendChild(f);
+  setTimeout(()=>f.remove(),2100);
+}
+function stopStory(){hmTimers.forEach(clearTimeout);hmTimers.length=0}
+
+function resetStory(){
+  stopStory();
+  const ids=hmCast.map(c=>c.id);
+  hmEl('hmEnd').classList.remove('on');
+  ids.forEach(id=>{
+    const c=hmEl(id);
+    c.classList.remove('hm-shake');
+    c.querySelector('.hm-bubble').classList.remove('on');
+    hmMood(id,'happy');
+  });
+  hmMove('hmS',18,0);hmMove('hmB',92,0);hmMove('hmH',HM_OFF,0);hmMove('hmD1',HM_OFF,0);hmMove('hmD2',HM_OFF+90,0);
+  hmStage.querySelectorAll('.hm-float').forEach(f=>f.remove());
+  setCaption('');
+}
+
+function playStory(){
+  fitStage();
+  resetStory();
+
+  hmAt(300,()=>setCaption('September 2019. A wedding. Two little boys, playing together...'));
+  hmAt(2000,()=>hmSay('hmB','Let us play!',2200));
+
+  hmAt(4800,()=>{setCaption('And then, Haya came marching in. 😠');hmMood('hmH','angry');hmMove('hmH',205)});
+  hmAt(7200,()=>{
+    hmSay('hmH','What did you two do?!',2400);
+    hmMood('hmS','shock');hmMood('hmB','shock');
+    hmShake('hmS',true);hmShake('hmB',true);
+  });
+
+  hmAt(9800,()=>{
+    hmShake('hmS',false);hmShake('hmB',false);
+    setCaption('But he only saw her eyes. 👀');
+    hmMood('hmS','love');
+  });
+  hmAt(10200,()=>hmFloat('hmS','💖'));
+  hmAt(11200,()=>hmFloat('hmS','💕'));
+
+  hmAt(12400,()=>{setCaption('He told her how beautiful her eyes were. 🥺');hmSay('hmS','Your eyes are so beautiful...',2800)});
+
+  hmAt(15600,()=>{
+    setCaption('She did not understand, but he kept blushing. 😊');
+    hmMood('hmH','confused');
+    hmMood('hmS','shy');
+    hmFloat('hmH','❓');
+  });
+
+  hmAt(18400,()=>{setCaption('Then the elder didis spotted them... 👀');hmMove('hmD1',275);hmMove('hmD2',360);hmMood('hmD1','angry');hmMood('hmD2','angry')});
+  hmAt(20800,()=>hmSay('hmD1','Are you two flirting?!',2200));
+  hmAt(23200,()=>hmSay('hmD2','Run away, both of you!',2200));
+
+  hmAt(25600,()=>{
+    setCaption('And they ran, hearts racing. 💖');
+    hmMood('hmS','shock');hmMood('hmB','shock');
+    hmMove('hmS',-110);hmMove('hmB',-90);
+    hmMove('hmH',HM_OFF);hmMove('hmD1',HM_OFF);hmMove('hmD2',HM_OFF+90);
+  });
+
+  hmAt(28200,()=>{
+    setCaption('A boy had just found his first and only love. 💖');
+    hmEl('hmEnd').classList.add('on');
+    boom();
+  });
+}
+window.startStory=playStory;
+window.stopStory=stopStory;
+resetStory();
+fitStage();
+
+// ===== COMIC SLIDESHOW =====
+let comicIdx=0;
+function showComic(n){
+  const slides=document.querySelectorAll('.comic-slide');
+  const total=slides.length;
+  comicIdx=(n+total)%total;
+  document.getElementById('comicTrack').style.transform='translateX(-'+(comicIdx*100)+'%)';
+  const dots=document.getElementById('comicDots');
+  if(dots.children.length!==total){dots.innerHTML='';for(let i=0;i<total;i++){dots.appendChild(document.createElement('span'))}}
+  [...dots.children].forEach((d,i)=>d.classList.toggle('on',i===comicIdx));
+}
+
+// ===== REASONS I LOVE YOU =====
+const reasons=[
+  'Your eyes. I fell for them in 2019 and I never got back up.',
+  'Your smile makes every worry disappear.',
+  'The way you care for me, even when I am sick.',
+  'You make me want to be a better man.',
+  'Your laugh is my favourite sound in the world.',
+  'You are brave, smart, and so talented. 492 out of 500!',
+  'You make ordinary days feel like movie scenes.',
+  'Because you chose me, and I will choose you forever.',
+  'The way you blush when I look at you for too long.',
+  'Your hugs feel like home.',
+  'You are the first thing I think about every morning.',
+  'You are the last thought in my head every night.',
+  'The way you say my name.',
+  'Your voice calms my whole heart.',
+  'You never gave up on us, even when things were hard.',
+  'Your kindness to everyone around you.',
+  'The way you take care of your little brothers and sister.',
+  'Your eyebrows. Yes, still your eyebrows.',
+  'How you scrunch your nose when you laugh.',
+  'You make me laugh on my worst days.',
+  'You listen to me like everything I say matters.',
+  'The hair tie deal that brought me to Pick and Choose.',
+  'You make waiting for you feel worth it.',
+  'Your cute little angry face. It started everything.',
+  'You are proof that first crushes can be forever.',
+  'The way you hold my hand without even thinking.',
+  'You look so pretty even when you say you do not.',
+  'You believe in me when I forget how.',
+  'Your handwritten letters, which I keep forever.',
+  'You make every cafe feel like our little universe.',
+  'You make me braver than I ever was.',
+  'Your hard work. Your result made me prouder than my own.',
+  'You are gentle with my heart.',
+  'You make silence feel like a conversation.',
+  'Your sweet little gifts and the thought behind each one.',
+  'You make me want to build a whole future with you.',
+  'Your mom raised an angel, and I am lucky she trusts me.',
+  'You look beautiful in snow, in sunlight, in everything.',
+  'The way you call me when I least expect it and make my day.',
+  'You made me believe in love that lasts.',
+  'Your smile when you are trying not to smile.',
+  'You turn small moments into memories I never want to lose.',
+  'You are patient with me, even when I am silly.',
+  'The way you fit perfectly in my arms.',
+  'You are my favourite hello and my hardest goodbye.',
+  'You made a shy boy brave enough to say I love you.',
+  'You smell like my favourite place in the world.',
+  'You make me proud to be yours.',
+  'The way your eyes sparkle when you are happy.',
+  'You are every reason I thank God.',
+  'You make my heart race and calm down at the same time.',
+  'The way you say "Siyu" and everything melts.',
+  'You are my peace in a noisy world.',
+  'You make me excited for tomorrow.',
+  'Your little jokes that only I understand.',
+  'You care about my dreams like they are your own.',
+  'You look at me like I am enough.',
+  'The way you get excited about small things.',
+  'You are my best friend and my favourite person.',
+  'You taught me that love can be gentle.',
+  'Your little acts of comfort, which fix everything.',
+  'The way you giggle when you are shy.',
+  'You make every road feel short when you are next to me.',
+  'You are the reason I smile at my phone.',
+  'Your late night talks that I never want to end.',
+  'You make me feel safe.',
+  'The way you pout when you want attention. I always give in.',
+  'You make birthdays, cakes and rainbows feel magical.',
+  'You are beautiful inside, even more than outside.',
+  'Your strength, even when you do not see it yourself.',
+  'You make me want to be on time, be sweet, and be better.',
+  'The way you wear your hair when you know I am looking.',
+  'You are the answer to every wish I made as a kid.',
+  'You never make me feel small.',
+  'You are my favourite notification.',
+  'Your cute little sleepy voice.',
+  'You make food taste better just by sharing the plate.',
+  'You understand my silences.',
+  'You are my courage and my comfort.',
+  'Your perfume, which I will never forget.',
+  'You trust me with your heart, and I will protect it always.',
+  'The way you tuck your hair behind your ear.',
+  'You make me feel like the luckiest boy alive.',
+  'You are my sunrise, even on cloudy days.',
+  'You are growing into the most amazing woman, and I get to watch.',
+  'You make our little corner of Delhi Heights feel like paradise.',
+  'Your dreams are going to come true, and I will cheer the loudest.',
+  'You make me feel loved without saying a word.',
+  'You stayed in my heart for years, and I did not even try to move you out.',
+  'You are my favourite chapter in every story.',
+  'You make me want to hold on tight and never let go.',
+  'Your small habits that nobody else notices, but I do.',
+  'You make 2:11 AM my favourite time of the whole day.',
+  'You are my today, my tomorrow and my forever.',
+  'The way you look at me when you think I am not watching.',
+  'You make every promise easy to keep.',
+  'You are my person, Haya Jaan.',
+  'Because with you, I am home.',
+  'You make even the boring days sparkle.',
+  'The way you tilt your head when you are thinking.',
+  'You are the plot twist I never saw coming and never want to lose.',
+  'You say "I love you" and I forget how to breathe.',
+  'Your tiny acts of care that mean the whole world.',
+  'You make me feel like a hero.',
+  'You forgive me faster than I deserve.',
+  'Your hair smells like a happy memory.',
+  'You can turn my frown upside down in one second.',
+  'You make every selfie look like art.',
+  'You love so loudly in the quietest ways.',
+  'You are my favourite adventure.',
+  'Because you stayed.',
+  'You are the reason I believe in destiny.',
+  'The way you stand up for the people you love.',
+  'You have the cutest way of saying "I am not angry" when you are.',
+  'You make my chest feel warm.',
+  'You are every good thing I prayed for.',
+  'You make me want to dance in the rain.',
+  'The little hearts you leave in my day.',
+  'You make me proud every single time you try.',
+  'You are my sweetest distraction.',
+  'Your fingers fit perfectly between mine.',
+  'You make me feel like a king without a crown.',
+  'You never stop being sweet to me.',
+  'You laugh with your whole face.',
+  'You make me slow down and enjoy the moment.',
+  'You are my favourite view.',
+  'You make my heart flutter like it is 2019 all over again.',
+  'You taught me patience, and it was worth the wait.',
+  'Your hugs last just long enough and never long enough.',
+  'The way you say goodnight.',
+  'You can make me smile from a thousand miles away.',
+  'You make me believe in happy endings.',
+  'You are brighter than every star in the sky.',
+  'Your voice notes are my favourite songs.',
+  'You are the calm in my chaos.',
+  'You make small gifts feel like treasures.',
+  'You make me feel understood.',
+  'You are the best thing that ever happened to my life.',
+  'The way you hide your smile behind your hand.',
+  'You never ask for much, and give me so much.',
+  'You are my safe place.',
+  'You look gorgeous in everything, even in your sleepy face.',
+  'You make me want to write poems, even bad ones.',
+  'The way you get lost in your favourite things.',
+  'You make ordinary roads feel like romantic drives.',
+  'You make my family love you without even trying.',
+  'You make me forgive myself.',
+  'You never judged me for being shy.',
+  'You are the sweetest part of my day.',
+  'You make my heart skip every time you walk in.',
+  'Your curiosity, your questions, your little world.',
+  'You were worth every second of waiting.',
+  'You make my dreams feel possible.',
+  'You are the prettiest hello in my phone.',
+  'The way you try to be strong for everyone.',
+  'You make my worst fears feel small.',
+  'You are my favourite person to share a plate with.',
+  'You are the best listener I know.',
+  'Your cute little dance when you are happy.',
+  'You give the best advice, even when I do not want it.',
+  'You make me want to learn everything about you, again and again.',
+  'You remember the tiniest details.',
+  'You make every anniversary feel like the first.',
+  'You make me feel like I belong.',
+  'You are my most beautiful coincidence.',
+  'You are the poetry I never knew how to write.',
+  'You make me say yes to every adventure.',
+  'You are the reason I smile in the middle of nowhere.',
+  'You are mine, and I am so thankful.',
+  'You keep your promises, and so will I.',
+  'The way you make me feel taller, braver, better.',
+  'You make winter feel warm.',
+  'You are always my first choice.',
+  'You love me on my loud days and my quiet days.',
+  'You make cake taste sweeter and photos look prettier.',
+  'Your messages make my whole day.',
+  'You are my favourite miracle.',
+  'You make me feel like we have all the time in the world.',
+  'You are the dream I never had to wake up from.',
+  'You make my heart feel wide open.',
+  'You treat my small wins like big victories.',
+  'The way you light up a room just by walking in.',
+  'You are every love song I ever liked.',
+  'You make "forever" sound like a real place.',
+  'You hug me like you mean it.',
+  'You are a little bit magic.',
+  'You are growing so beautifully, and I am so proud.',
+  'You make me feel rich, even with empty pockets.',
+  'You are my sweetest memory in the making.',
+  'You make me want to hold your hand through everything.',
+  'You are brave in ways you do not even know.',
+  'You look at me and everything makes sense.',
+  'You make me fall in love with the little things.',
+  'You are everything I hoped for, and more.',
+  'You make Mondays feel like Fridays.',
+  'You are the best thing I never planned.',
+  'You make me want to call you just to hear you breathe.',
+  'You are the colour in my black and white days.',
+  'You make every little win worth celebrating.',
+  'The way you rest your head on my shoulder.',
+  'You make me feel like I can fly.',
+  'You are my sweetest secret that I am proud to tell the world.',
+  'You make me love the sound of my own name.',
+  'You make me feel at peace.',
+  'You make "I miss you" feel like poetry.',
+  'You make me excited for the ordinary.',
+  'Your small kindnesses to strangers.',
+  'The way you try new things even when you are scared.',
+  'You make me feel like I am enough.',
+  'You are my greatest blessing.',
+  'You make my phone screen my favourite place.',
+  'Your messy hair days are my favourite.',
+  'You make it so easy to be myself.',
+  'You say my favourite words in my favourite voice.',
+  'You are the reason I look forward to every weekend.',
+  'You make my old songs sound new.',
+  'You never let me feel alone.',
+  'The way you root for me.',
+  'You make waiting feel like a love story.',
+  'You make my heart feel full.',
+  'You make a simple walk feel like a movie.',
+  'You make every goodbye hard, because every hello is so beautiful.',
+  'You are my favourite thought.',
+  'You make me appreciate every sunrise.',
+  'You are my favourite place to rest my heart.',
+  'You laugh at my silly jokes.',
+  'You make "us" my favourite word.',
+  'You make me feel chosen.',
+  'You are a dream in daylight.',
+  'You are my greatest gift.',
+  'You love without keeping score.',
+  'You make me feel so lucky it is almost scary.',
+  'You are my favourite fairy tale.',
+  'You are a reason to believe in miracles.',
+  'You made the world gentler for me.',
+  'You turn my "maybe" into "yes".',
+  'You are the heartbeat in my favourite song.',
+  'You are my favourite what if that became what is.',
+  'You make me want to protect your smile at all costs.',
+  'You are sunshine in human form.',
+  'You make every year feel like a season of love.',
+  'You make the cold nights warm.',
+  'You are the loudest silence in my heart.',
+  'You make me feel at home in a crowded room.',
+  'You show me what real love looks like.',
+  'You are always worth the effort.',
+  'You make my world a prettier place.',
+  'You are my softest landing.',
+  'You make me grateful for tiny things.',
+  'You are the best part of my past, present and future.',
+  'You make every goal feel closer.',
+  'You are my favourite maybe, always, forever.',
+  'You make life feel like a gift.',
+  'You make my heart feel brave.',
+  'You are the answer I stopped searching for.',
+  'You make every day a little brighter.',
+  'You make me feel adored.',
+  'You make hugging feel like healing.',
+  'You are my favourite adventure partner.',
+  'You make me say thank you to the universe.',
+  'You are my heart in human form.',
+  'You are lovely in every light.',
+  'You make my life feel like a love letter.',
+  'You are my sweetest habit.',
+  'You are my favourite reason to stay up late.',
+  'You make my mornings feel golden.',
+  'You make love feel easy.',
+  'You are the kind of beautiful that stays.',
+  'You are the love I always wished for.',
+  'You make every moment count.',
+  'You make my dreams feel closer.',
+  'You make my soul smile.',
+  'You make my world feel complete.',
+  'You are my yesterday, today and every tomorrow.',
+  'You make me want to be your forever.',
+  'You are the reason my heart says yes.',
+  'You are every reason, every season.',
+  'You make my love grow every day.',
+  'You make the impossible feel simple.',
+  'You make me glad I waited.',
+  'You are the story I want to keep writing.',
+  'You are the light I follow.',
+  'You make me feel like the happiest boy alive.',
+  'You are the one my heart chose, long before my mind did.',
+  'You are my always.',
+  'You make me smile just by existing.',
+  'You are the dream I am living.',
+  'You are my favourite everything.',
+  'You are my reason to believe in forever.',
+  'You are my one and only, Haya Jaan.',
+  'And the biggest reason of all: it is simply you. 💖'
+];
+
+const rg=document.getElementById('reasonsGrid');
+const fallback=['I love you more than yesterday, less than tomorrow.','Another day, another reason, and it is still you.','You are my favourite person, today and every day.','I will find a new reason for you tomorrow too.'];
+const emojiMap=[
+  [/eyes|eyebrow|look at me|looks at me|view|sparkle/i,'👁️'],
+  [/smile|smiling/i,'🌞'],
+  [/laugh|giggle|joke|funny/i,'🎈'],
+  [/hug|arms|shoulder|comfort/i,'🧸'],
+  [/hand|fingers/i,'🤝'],
+  [/hair|ear/i,'🎀'],
+  [/cake|birthday|plate|food|cafe|taste/i,'🍰'],
+  [/rainbow/i,'🌈'],
+  [/snow|winter|cold/i,'❄️'],
+  [/rain|dance/i,'☔'],
+  [/star|sky|dream|wish|magic|miracle|fairy/i,'✨'],
+  [/sun|morning|golden|bright|light|sunrise|daylight/i,'🌅'],
+  [/night|goodnight|sleep|late|moon|2:11/i,'🌙'],
+  [/song|voice|music|poem|poetry|sing|hello/i,'🎶'],
+  [/letter|handwritten|write|message|notification|phone|call|voice notes/i,'💌'],
+  [/gift|treasure|present|rich/i,'🎁'],
+  [/promise|forever|always|marry|future|ring/i,'💍'],
+  [/home|safe|peace|calm|rest|landing|roof/i,'🏡'],
+  [/road|drive|walk|adventure|trip|fly/i,'🚗'],
+  [/brave|strong|courage|hero|proud|result|hard work|talented|smart|492/i,'🏆'],
+  [/kind|gentle|care|caring|sweet|angel|soft/i,'🌸'],
+  [/flower|rose|bouquet|beautiful|pretty|gorgeous|lovely/i,'🌹'],
+  [/perfume|smell/i,'🌷'],
+  [/little brother|sister|brothers|family|mom|mother/i,'🧸'],
+  [/blush|shy|cute|pout|nose/i,'🍓'],
+  [/crush|first|2019|started|began/i,'💘'],
+  [/blessing|thank|god|pray|destiny|universe/i,'🙏'],
+  [/story|chapter|book|fairy tale|plot/i,'📖'],
+  [/butterfl|flutter/i,'🦋'],
+  [/heart|love|adore|miss/i,'💝']
+];
+const extra=['🎀','✨','🧸','🌸','🦋','🍓','💝','🍭','💐','🧁','🌠','🩷'];
+function emojiFor(text,i){
+  for(const [re,e] of emojiMap){if(re.test(text))return e}
+  return extra[i%extra.length];
+}
+
+function buildPool(){
+  const p=reasons.slice();
+  for(let i=p.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[p[i],p[j]]=[p[j],p[i]]}
+  while(p.length<365){p.push(fallback[p.length%fallback.length])}
+  return p;
+}
+for(let i=0;i<365;i++){
+  const c=document.createElement('div');
+  c.className='flip';
+  c.innerHTML='<div class="flip-in"><div class="flip-f"><span class="flip-e">💝</span><small>Day '+(i+1)+'</small></div><div class="flip-b"></div></div>';
+  c.onclick=()=>{c.classList.toggle('open');if(c.classList.contains('open'))boom()};
+  rg.appendChild(c);
+}
+function shuffleReasons(){
+  const p=buildPool();
+  document.querySelectorAll('.flip').forEach((c,i)=>{
+    c.classList.remove('open');
+    c.querySelector('.flip-b').textContent=p[i];
+    c.querySelector('.flip-e').textContent=emojiFor(p[i],i);
+  });
+  boom();
+}
+shuffleReasons();
+
+// ===== TIMERS =====
+function setT(id,v){const e=document.getElementById(id);if(e)e.textContent=v}
+
+function runTimer(prefix,startDate){
+  function t(){
+    const now=new Date();
+    if(now<startDate){
+      setT(prefix+'Y',0);setT(prefix+'M',0);setT(prefix+'D',0);setT(prefix+'H',0);setT(prefix+'Min',0);setT(prefix+'S',0);
+      return;
+    }
+    let y=now.getFullYear()-startDate.getFullYear();
+    let m=now.getMonth()-startDate.getMonth();
+    let d=now.getDate()-startDate.getDate();
+    let h=now.getHours()-startDate.getHours();
+    let mi=now.getMinutes()-startDate.getMinutes();
+    let s=now.getSeconds()-startDate.getSeconds();
+    if(s<0){s+=60;mi--}
+    if(mi<0){mi+=60;h--}
+    if(h<0){h+=24;d--}
+    if(d<0){d+=new Date(now.getFullYear(),now.getMonth(),0).getDate();m--}
+    if(m<0){m+=12;y--}
+    setT(prefix+'Y',y);setT(prefix+'M',m);setT(prefix+'D',d);setT(prefix+'H',h);setT(prefix+'Min',mi);setT(prefix+'S',s);
+  }
+  setInterval(t,1000);t();
+}
+runTimer('t',new Date(2025,11,27,2,11,0));
+runTimer('a',new Date(2019,8,14,0,0,0));
+runTimer('b',new Date(2019,8,15,0,0,0));
+</script>
+</body>
+</html>
